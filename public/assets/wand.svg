@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="128" height="128">
+  <rect x="2" y="28" width="44" height="6" rx="3" fill="#6b4f2f" />
+  <rect x="46" y="24" width="16" height="12" rx="2" fill="#8b5e3c" />
+  <circle cx="56" cy="20" r="6" fill="#E6C09A" />
+  <!-- Placeholder wand icon: replace with detailed asset -->
+</svg>

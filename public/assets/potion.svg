@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="128" height="128">
+  <ellipse cx="32" cy="50" rx="18" ry="6" fill="#2a6f4a" />
+  <path d="M20 50 L26 20 L38 20 L44 50 Z" fill="#347a5a" />
+  <rect x="26" y="12" width="12" height="10" fill="#233" />
+  <!-- Placeholder potion icon -->
+</svg>
